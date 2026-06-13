@@ -1,0 +1,111 @@
+/* ======================
+ESTILO GERAL
+====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+
+/* ======================
+HEADER E MENU
+====================== */
+header {
+  background: #2e7d32;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ======================
+HERO
+====================== */
+.hero {
+  padding: 40px;
+  text-align: center;
+  background: #a5d6a7;
+}
+
+/* ======================
+LAYOUT GRID
+====================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ======================
+CARDS
+====================== */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* ======================
+CONTEÚDO
+====================== */
+.content {
+  padding: 20px;
+}
+
+/* ======================
+FOOTER
+====================== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #2e7d32;
+  color: white;
+  margin-top: 20px;
+}
+
+/* ======================
+RESPONSIVIDADE
+====================== */
+@media (max-width: 768px) {
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .hero {
+    padding: 20px;
+  }
+}
